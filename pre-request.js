@@ -9,7 +9,7 @@ if (!id) {
     throw new Error("Environment does not have an 'api_id'. Please ensure you have configured a Veracode environment.");
 }
 const key = pm.environment.get('api_key');
-if (!id) {
+if (!key) {
     throw new Error("Environment does not have an 'api_key'. Please ensure you have configured a Veracode environment.");
 }
 
